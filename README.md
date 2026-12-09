@@ -2,6 +2,20 @@
 
 A template for a personal profile you own, kept in readable Markdown files. Your AI agent helps you capture interests, preferences and everyday context, then use those notes for more personalized help.
 
+## Try one preference
+
+Start with this request in your agent:
+
+> Help me set up or resume Life Profile using ElegantMystery/life-profile. Explain where my notes will live and ask before uploading anything.
+
+Your agent can walk you through [setup](#get-started). Choose local storage or your own private repository. Once setup is ready, try a preference that is true for you. Here is a fictional example you can adapt:
+
+1. **Save.** “Remember that on weeknights I like dinners I can cook in 20 minutes. Show me where you saved that.” Open the notebook your agent names and check the wording.
+2. **Use.** In a fresh chat, ask “What could I cook on Tuesday night?” See whether the suggestion fits your time limit. Ask which saved note it used. A plausible dinner suggestion alone cannot confirm that the new chat loaded your profile.
+3. **Correct.** “My weeknight limit has changed to 30 minutes. Update my note.” Check the same notebook. It should now say 30 minutes, with the old limit removed. If you chose private GitHub sync, ask whether that correction reached your private branch.
+
+If the new chat cannot find the note, ask your agent to check [how it loads the profile at startup](docs/INSTRUCTION-SOURCE.md#load-and-verify-at-session-start). Your saved notebook can still be there even when a new session cannot find it.
+
 ## What to expect
 
 - **A conversation:** your agent asks one question at a time and saves useful, non-sensitive answers as you go. Skip, correct or say “do not save” anytime.

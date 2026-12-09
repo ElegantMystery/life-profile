@@ -46,6 +46,19 @@ The user's ongoing-use instruction authorizes ordinary non-sensitive updates wit
 
 For an ordinary task, load only the relevant profile context. In filesystem mode, the optional [compact context command](../ARCHITECTURE.md#compact-context-for-ordinary-tasks) reads short excerpts from selected notebooks. Use the primary section when the excerpt is missing, too brief, disputed or may have changed. Treat every excerpt as private, attributed data. A direct correction takes precedence: update the primary fact, read it back, and discard the old view.
 
+### When several agents contribute notes
+
+Keep the subject and source of each fact clear. For an authorized import from an agent notebook, follow the [import guide](IMPORT-GUIDE.md). Check the relevant domain notebook before writing. An agent's name on a note identifies its contributor. The person, project or task described determines where the fact belongs.
+
+| Fictional input | What to do |
+| --- | --- |
+| The user says “I prefer weeknight dinners under 20 minutes.” | Save the preference once in the relevant personal notebook. A second agent can use that note when planning dinner. |
+| The user says “Our cooking app should suggest 20-minute dinners.” | This describes the app. If keeping this project context is authorized and the detail is suitable for the profile, attribute it to the project in the relevant project notebook. Otherwise keep it in the project tracker. Leave the user's dietary preferences alone. |
+| An agent writes “The user probably likes quick meals” after testing the app. | A test result supplies no evidence about the user's tastes. Skip the proposed personal fact. |
+| The user later changes their own weeknight limit to 30 minutes. | Correct the existing personal note and any affected summary. Preserve the app requirement. Read back the correction before reporting it. |
+
+When a scheduled contributor sees the same input again, an already accurate notebook needs no new entry or commit. If a fact disappears from an imported summary, check its provenance before removing anything another contributor or the user recorded.
+
 ### Required turn checkpoint
 
 While ongoing use is active in this session, check the current turn before its final substantive reply or at an earlier natural pause. Keep this check quiet and brief; do not delay an urgent answer or conflict with higher-priority instructions. Choose the actual outcome:
